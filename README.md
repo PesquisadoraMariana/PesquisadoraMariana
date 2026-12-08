@@ -15,6 +15,12 @@ Além disso, trabalho com a teoria do desenvolvimento desigual na região de inf
   
 [![QGIS](https://img.shields.io/badge/QGIS-93b023?style=for-the-badge&logo=qgis&logoColor=white)](https://qgis.org/) [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/) ![Google Gemini](https://shields.io)
 
+
+![QGIS](https://shields.io)
+![Python](https://shields.io)
+![Google Gemini](https://shields.io)
+
+
 ## ✉️ Portal de contato
 
 <a href="https://api.whatsapp.com/send/?phone=5563992403936" target="_blank">
