@@ -13,7 +13,7 @@ Além disso, trabalho com a teoria do desenvolvimento desigual na região de inf
 
 ## 🔮 Artefatos & Tecnologias que invoco
   
-[![QGIS](https://img.shields.io/badge/QGIS-93b023?style=for-the-badge&logo=qgis&logoColor=white)](https://qgis.org/) [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/) [![Grok](https://img.shields.io/badge/Grok-000000?style=for-the-badge&logo=x&logoColor=white)](https://grok.x.ai/) 
+[![QGIS](https://img.shields.io/badge/QGIS-93b023?style=for-the-badge&logo=qgis&logoColor=white)](https://qgis.org/) [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/) ![Google Gemini](https://shields.io)
 
 ## ✉️ Portal de contato
 
